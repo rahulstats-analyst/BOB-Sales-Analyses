@@ -15,7 +15,7 @@ This repository serves to demonstrate end-to-end data processing, visualization,
 
 ## 👁️ Visual Preview
 
-![BOB Sales Analysis Dashboard](image_e28195.png)
+![BOB Sales Analysis Dashboard](1727781796795.jpg)
 
 ---
 
