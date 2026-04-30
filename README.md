@@ -15,7 +15,7 @@ This repository serves to demonstrate end-to-end data processing, visualization,
 
 ## 👁️ Visual Preview
 
-https://github.com/rahulstats-analyst/BOB-Sales-Analyses/blob/main/1727781796795.jpg?raw=true
+![BOB Sales Analysis Dashboard](image_e28195.png)
 
 ---
 
