@@ -15,8 +15,7 @@ This repository serves to demonstrate end-to-end data processing, visualization,
 
 ## 👁️ Visual Preview
 
-*(Note: Replace the path below with the actual path to your uploaded dashboard image in the repo)*
-![BOB Sales Analysis Dashboard](./assets/dashboard_screenshot.png)
+![BOB Sales Analysis Dashboard](./assets/dashboard_screenshot.png](https://media.licdn.com/dms/image/v2/D562DAQF74s7w6ER-IQ/profile-treasury-image-shrink_480_480/profile-treasury-image-shrink_480_480/0/1727781796795?e=1778173200&v=beta&t=hB8wVGzPcVSNUJ0LUoc9KmV8FqxwTutbyW8-73n1qXU))
 
 ---
 
